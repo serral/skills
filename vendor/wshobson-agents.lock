@@ -1,6 +1,6 @@
 upstream: https://github.com/wshobson/agents
 license: MIT
-pinned_sha: 2de74ac1c8f6669821dcef13153332c3168033c1
+pinned_sha: e66c24f24d475dff3d34cc3042038b4003ced44e
 imported_at: 2026-04-27
 deferred_targets:
   - name: backend-api-security
