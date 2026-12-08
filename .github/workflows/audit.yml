@@ -23,3 +23,6 @@ jobs:
 
       - name: Verify marketplace.json is in sync
         run: python3 scripts/manifest.py --check
+
+      - name: Agent Skills spec lint
+        run: ruby scripts/lint-skills.rb

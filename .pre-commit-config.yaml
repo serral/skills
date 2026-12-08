@@ -57,3 +57,10 @@ repos:
         language: system
         pass_filenames: false
         files: '^(skills/.*|vendor/.*\.lock|scripts/audit\.sh)$'
+
+      - id: skills-spec-lint
+        name: Agent Skills spec lint (scripts/lint-skills.rb)
+        entry: ruby scripts/lint-skills.rb
+        language: system
+        pass_filenames: false
+        files: '^(skills/.*/SKILL\.md|scripts/lint-skills\.rb)$'
