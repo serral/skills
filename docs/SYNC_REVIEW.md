@@ -154,7 +154,7 @@ If everything passes:
 After the sync lands on `main`:
 
 - [ ] Spot-check one or two installed plugin bundles in Claude Code
-      (`/plugin install <bundle>@serral`) and confirm skills load.
+      (`/plugin install <bundle>@serralSkills`) and confirm skills load.
 - [ ] If an upstream introduced a new dependency (MCP server, env var,
       external tool), update `vendor/<lock>.vetting_flags` and surface
       it in the README plugin table.

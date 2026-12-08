@@ -1,6 +1,6 @@
 # serral/skills
 
-Personally curated Claude Code skills, vendored from three vetted upstream
+Personally curated Claude Code skills, vendored from four vetted upstream
 repos. Exposed as a Claude Code plugin marketplace **and** a flat `skills/`
 tree, with a sync workflow that keeps everything pinned, scanned, and
 reviewed.
@@ -15,13 +15,13 @@ backend, frontend, fullstack.**
 /plugin marketplace add serral/skills
 
 # Then install whichever bundles you want:
-/plugin install security-core@serral
-/plugin install secdevops-core@serral
-/plugin install infra-core@serral
-/plugin install devops-core@serral
-/plugin install backend-core@serral
-/plugin install frontend-core@serral
-/plugin install fullstack-core@serral
+/plugin install security-core@serralSkills
+/plugin install secdevops-core@serralSkills
+/plugin install infra-core@serralSkills
+/plugin install devops-core@serralSkills
+/plugin install backend-core@serralSkills
+/plugin install frontend-core@serralSkills
+/plugin install fullstack-core@serralSkills
 ```
 
 Or, for a single skill without committing to a bundle, symlink it directly:
@@ -71,8 +71,7 @@ content, runs `uvx snyk-agent-scan@latest`, and produces a diff for review. The
 │   ├── audit.sh                      # run snyk-agent-scan + grep checks
 │   └── manifest.py                   # regenerate marketplace.json from plugins/
 ├── .github/workflows/{audit,sync}.yml
-├── NOTICE                            # upstream attribution
-└── plan.md                           # original design doc
+└── NOTICE                            # upstream attribution
 ```
 
 ## Sync workflow
