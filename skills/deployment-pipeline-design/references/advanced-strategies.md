@@ -65,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run Trivy vulnerability scan
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: ghcr.io/${{ github.repository }}:${{ needs.build.outputs.image_tag }}
           exit-code: 1
@@ -556,6 +556,7 @@ Automatically block production deployments during freeze windows:
 ```python
 #!/usr/bin/env python3
 # scripts/check-freeze-window.py
+import os
 import sys
 from datetime import datetime, timezone
 
@@ -573,7 +574,7 @@ for fm, d_start, d_end, label in FREEZE_WINDOWS:
     if fm == month and d_start <= day <= d_end:
         print(f"BLOCKED: Deployment freeze active — {label}")
         print("Override with FORCE_DEPLOY=true environment variable if critical.")
-        if not os.environ.get("FORCE_DEPLOY"):
+        if os.environ.get("FORCE_DEPLOY") != "true":
             sys.exit(1)
 
 print("No active freeze window — deployment allowed.")
