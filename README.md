@@ -1,4 +1,6 @@
 # serral/skills
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fserral%2Fskills.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fserral%2Fskills?ref=badge_shield)
+
 
 Personally curated Claude Code skills, vendored from four vetted upstream
 repos. Exposed as a Claude Code plugin marketplace **and** a flat `skills/`
@@ -110,3 +112,6 @@ this. See [Keeping the CHANGELOG current](docs/OPERATIONS.md#keeping-the-changel
 
 This repo is MIT (see `LICENSE`). Vendored skills retain their upstream
 licenses; see `NOTICE` for attribution.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fserral%2Fskills.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fserral%2Fskills?ref=badge_large)
